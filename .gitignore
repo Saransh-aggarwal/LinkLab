@@ -1,0 +1,28 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build & packaging artifacts
+*.zip
+*.crx
+*.pem
+dist/
+build/
+
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+.projectmem/
+
+.projectmem/events.jsonl
+.projectmem/watch.pid
+.projectmem/watch.log
+.projectmem/structure.json
